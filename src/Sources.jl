@@ -1,17 +1,7 @@
 module Sources
 
-"""
-    hello(who::String)
+using PCHIP
 
-Return "Hello, `who`".
-"""
-hello(who::String) = "Hello, $who"
-
-"""
-    domath(x::Number)
-
-Return `x + 5`.
-"""
-domath(x::Number) = x + 5
+export PCHIP
 
 end # module Sources
